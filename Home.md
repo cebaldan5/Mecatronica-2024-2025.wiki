@@ -2,4 +2,5 @@
 
 ## CV
 
-* **Nombre**: cebaldan5
+* **Nombre**: Daniel C
+* **Escuela**: Tecnológico de Monterrey
