@@ -24,3 +24,6 @@ Es curioso ya que al utilizar Windows y no tener tanta experiencia en GitHub sie
 Pero al tener bases fuertes, con un par de videos de configuración y un poco de práctica noto un avance grande.
 
 Igual por mi parte descargue las plataformas de Arduino IDE y SolidWorks. Como tengo una nueva laptop, puedo aprovechar la instalación de softwares para reorganizar mi computadora y descargar estos 2 programas que van a ser muy útiles. 
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/Arduino.png)
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/SolidWorks.png)
