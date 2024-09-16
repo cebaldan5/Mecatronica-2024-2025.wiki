@@ -27,3 +27,37 @@ Igual por mi parte descargue las plataformas de Arduino IDE y SolidWorks. Como t
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/Arduino.png)
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/SolidWorks.png)
+
+### 16/09/2024
+
+#### SVG
+
+Los mapas de bits, anteriormente cada pixel representa una serie de bits almacenados que representan el color. Al hacer zoom a la pantalla, se ven los bits, con todo y suavización. 
+
+.raw, .bin te salen tamaños y archivos gigantes, se usan en cámaras.
+En un fichero comprimido se utiliza, .jpg, .gif, .png una imagen comprimida. 
+
+Gráficos vectoriales: hacer zoom sin ver pixeles, se hacen con un procesado independiente de el hardware de la pantalla. 
+Usando el centro x,y radio y grosor, se hacen cálculos matemáticos, todo se parametriza, pero hay lentitud. Solo se almacenan los parámetros.
+El formato vectorial es SVG: Scalable Vector Graphing. Es un formato de texto, 
+
+Parámetros importantes: height y width para la página + xmlns como "nombre"
+
+* Rectángulo: width, height, x, y, fill
+* Rectángulo Redondeado: width, height, x, y, fill, rx
+* Circulo: cx, cy, r, fill
+* Elipse: cx, cy, rx, ry, fill
+* Línea: x1, x2, y1, y2, stroke
+* Triangulo y polygonos: points, stroke, fill
+* Polylines: points, fill stroke 
+* ETC.
+
+#### Inkscape
+
+Dibujo 2D, se guarda en SVG, utilizado más de forma "artistica" que con diseño directamente. Descargar 1.3.2
+ 
+
+
+
+
+
