@@ -54,7 +54,10 @@ Parámetros importantes: height y width para la página + xmlns como "nombre"
 
 #### Inkscape
 
-Dibujo 2D, se guarda en SVG, utilizado más de forma "artistica" que con diseño directamente. Descargar 1.3.2
+Dibujo 2D, se guarda en SVG, utilizado más de forma "artística" que con diseño directamente. Descargar 1.3.2
+Podemos pintar cosas con figuras básicas; rectángulos y círculos. 
+
+Ej: 
  
 
 
