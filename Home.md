@@ -60,6 +60,16 @@ Podemos pintar cosas con figuras básicas; rectángulos y círculos.
 Ejemplo de dibujo:
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L3/DibujoPrueba1_inkscape.svg)
+
+### 18/09/2024
+
+El formato suele dar igual por ser vectorial. Por defecto el A4. Si calcas te puede salir súper bien.
+
+Reto 2: cadena de eslabones
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto2_Cadena_de_eslabones.svg)
+
+Reto 3: cadena de eslabones redondeados y sin relleno
  
 
 
