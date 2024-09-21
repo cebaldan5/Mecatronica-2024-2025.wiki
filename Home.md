@@ -65,12 +65,18 @@ Ejemplo de dibujo:
 
 El formato suele dar igual por ser vectorial. Por defecto el A4. Si calcas te puede salir súper bien.
 
-Reto 2: cadena de eslabones
+Reto 2: Cadena de eslabones
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto2_Cadena_de_eslabones.svg)
 
-Reto 3: cadena de eslabones redondeados y sin relleno
+Reto 3: Cadena de eslabones redondeados y sin relleno
  
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto3_Cadena_de_eslabones_redondado_Srelleno.svg)
+
+Reto 4: Objetos con círculos y sus variantes 
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto4_Circulos_y_variantes.svg)
+
 
 
 
