@@ -77,7 +77,13 @@ Reto 4: Objetos con círculos y sus variantes
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto4_Circulos_y_variantes.svg)
 
+Reto 5: Figuras geométricas
 
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto5_Figuras_Geom%C3%A9tricas.svg)
+
+Reto 6: Objetos con curvas
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto6_Objetos%20_con_curvas.svg)
 
 
 
