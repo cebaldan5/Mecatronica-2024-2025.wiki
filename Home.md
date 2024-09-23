@@ -85,6 +85,14 @@ Reto 6: Objetos con curvas
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto6_Objetos%20_con_curvas.svg)
 
+### 23/09/2024
+
+Hoy vimos muchas herramientas más de inkscape, desde snap, diferentes capas, como utilizar los nodos en letras, y como hacer objetos, así como degradados, a continuación mis notas de la clase: 
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Notas.svg)
+
+
+
 
 
 
