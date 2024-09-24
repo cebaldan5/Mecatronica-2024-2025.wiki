@@ -96,6 +96,31 @@ Hoy vimos muchas herramientas más de inkscape, desde snap, diferentes capas, co
 Dibujo de un pikachu: 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Pikachu.svg)
 
+Reto 7: Piezas de tetris
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto7Piezas_de_tetris.svg)
+
+Reto 8: Cabeza de un robot
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto8Cabeza_de_un_robot.svg)
+
+Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto9Dibuja_un_eslab%C3%B3n_utilizando_gu%C3%ADas_y_ajustes_a_elementos.svg)
+
+Reto 10: Eslabón con medidas
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto10Eslab%C3%B3n_con_medidas.svg)
+
+Reto 11: Cadena cinemática
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto11Cadena_cinem%C3%A1tica.svg)
+
+Reto 12: Calcando a Peper
+
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto12Calcando_a_Peper.svg)
+
+
 
 
 
