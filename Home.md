@@ -57,7 +57,7 @@ Parámetros importantes: height y width para la página + xmlns como "nombre"
 Dibujo 2D, se guarda en SVG, utilizado más de forma "artística" que con diseño directamente. Descargar 1.3.2
 Podemos pintar cosas con figuras básicas; rectángulos y círculos. 
 
-Ejemplo de dibujo:
+##### Ejemplo de dibujo:
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L3/DibujoPrueba1_inkscape.svg)
 
@@ -65,23 +65,23 @@ Ejemplo de dibujo:
 
 El formato suele dar igual por ser vectorial. Por defecto el A4. Si calcas te puede salir súper bien.
 
-Reto 2: Cadena de eslabones
+##### Reto 2: Cadena de eslabones
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto2_Cadena_de_eslabones.svg)
 
-Reto 3: Cadena de eslabones redondeados y sin relleno
+##### Reto 3: Cadena de eslabones redondeados y sin relleno
  
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto3_Cadena_de_eslabones_redondado_Srelleno.svg)
 
-Reto 4: Objetos con círculos y sus variantes 
+##### Reto 4: Objetos con círculos y sus variantes 
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto4_Circulos_y_variantes.svg)
 
-Reto 5: Figuras geométricas
+##### Reto 5: Figuras geométricas
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto5_Figuras_Geom%C3%A9tricas.svg)
 
-Reto 6: Objetos con curvas
+##### Reto 6: Objetos con curvas
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L4/Reto6_Objetos%20_con_curvas.svg)
 
@@ -96,27 +96,27 @@ Hoy vimos muchas herramientas más de inkscape, desde snap, diferentes capas, co
 Dibujo de un pikachu: 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Pikachu.svg)
 
-Reto 7: Piezas de tetris
+##### Reto 7: Piezas de tetris
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto7Piezas_de_tetris.svg)
 
-Reto 8: Cabeza de un robot
+##### Reto 8: Cabeza de un robot
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto8Cabeza_de_un_robot.svg)
 
-Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos
+##### Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto9Dibuja_un_eslab%C3%B3n_utilizando_gu%C3%ADas_y_ajustes_a_elementos.svg)
 
-Reto 10: Eslabón con medidas
+##### Reto 10: Eslabón con medidas
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto10Eslab%C3%B3n_con_medidas.svg)
 
-Reto 11: Cadena cinemática
+##### Reto 11: Cadena cinemática
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto11Cadena_cinem%C3%A1tica.svg)
 
-Reto 12: Calcando a Peper
+##### Reto 12: Calcando a Peper
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto12Calcando_a_Peper.svg)
 
