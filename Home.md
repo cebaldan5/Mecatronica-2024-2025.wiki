@@ -92,7 +92,7 @@ Hoy vimos muchas herramientas más de inkscape, desde snap, diferentes capas, co
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Notas.svg)
 
-#### Booleano: 
+#### Booleano y Diseño 2D con Snap: 
 Dibujo de un pikachu: 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Pikachu.svg)
 
