@@ -120,6 +120,13 @@ Dibujo de un pikachu:
 
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L5/Reto12Calcando_a_Peper.svg)
 
+### 30/09/2024
+
+Formato fuente, no hay como tal, lo más similar es, se puede utilizar freeCAD, yo utilizaré SolidWorks, bibiloteca OCC entre solidos (C++)
+
+
+
+
 
 
 
