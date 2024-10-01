@@ -123,7 +123,15 @@ Dibujo de un pikachu:
 ### 30/09/2024
 
 Formato fuente, no hay como tal, lo más similar es, se puede utilizar freeCAD, yo utilizaré SolidWorks, bibiloteca OCC entre solidos (C++)
+Para el diseño 3D se va a utilizar SolidWorks, tengo desde antes una licencia, así como un certificado, por lo que me resultará más fácil. 
 
+Pieza de mecano: 
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/Pieza%20de%20mecano.SLDPRT)
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/Pieza_de_mecano_JPG.png)
+
+PortaUSB
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/PortaUSB.SLDPRT)
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/PortaUSB_JPG.png)
 
 
 
