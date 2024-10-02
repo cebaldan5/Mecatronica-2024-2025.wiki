@@ -133,6 +133,23 @@ PortaUSB:
 Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/PortaUSB.SLDPRT
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L6/PortaUSB_JPG.png)
 
+### 02/10/2024
+
+Se utilizo más la herramienta de dibujo 3D
+
+Ejemplos de dibujos: 
+
+#### Soporte de Celular
+Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/SoporteCelular.SLDPRT 
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/SoporteCelularFoto.png)
+
+#### Peón
+Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/PiezaAjedrez.SLDPRT
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/PiezaAjedrezFoto.png)
+
+#### Tope con Tornillo y Tuerca
+Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/TopeConTornilloYTuerca.SLDPRT
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/TopeConTornilloYTuercaFoto.png)
 
 
 
