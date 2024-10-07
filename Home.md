@@ -158,13 +158,13 @@ Tenemos objectos primitivos y objetos simples con el uso de la extrusión de un 
 Ejercicios de dibujos:
 
 #### Ex-009 
-Enlace: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009.SLDPRT)
-Plano: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009_dibujo.SLDDRW)
+Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009.SLDPRT
+Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009_dibujo.SLDDRW
 Foto: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009_foto.png)
 
 #### Ex-010
-Enlace: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria.SLDPRT)
-Plano: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria_dibujo.SLDDRW)
+Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria.SLDPRT
+Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria_dibujo.SLDDRW
 Foto: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_foto.png)
 
 
