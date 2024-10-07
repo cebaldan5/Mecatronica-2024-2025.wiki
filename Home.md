@@ -151,6 +151,22 @@ Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/PiezaAje
 Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/TopeConTornilloYTuerca.SLDPRT
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L7/TopeConTornilloYTuercaFoto.png)
 
+### 07/10/2024
+
+Tenemos objectos primitivos y objetos simples con el uso de la extrusión de un croquis. La forma básica es con la geometría constructiva combinada con operaciones booleanas, difícil modificación. Planos van en una hoja, se suelen usar Hojas A4 para piezas de ingeniería. En la sección de planos hay que tener en cuenta la escala que debería de tener, ya que piezas muy pequeñas no se podrían ver bien. También tener en cuenta la redundancia de la información.
+
+Ejercicios de dibujos:
+
+#### Ex-009 
+Enlace: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009.SLDPRT)
+Plano: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009_dibujo.SLDDRW)
+Foto: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-009_foto.png)
+
+#### Ex-010
+Enlace: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria.SLDPRT)
+Plano: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria_dibujo.SLDDRW)
+Foto: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_foto.png)
+
 
 
 
