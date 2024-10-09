@@ -167,6 +167,22 @@ Enlace: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_s
 Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_simetria_dibujo.SLDDRW
 Foto: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L8/EX-010_foto.png)
 
+### 09/10/2024
+
+Ensambles y vista extorsionada. 
+
+#### Ejemplo de Mesa de IKEA
+Mesa Base: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Mesa_base.SLDPRT
+Mesa Pata: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Mesa_pata.SLDPRT 
+Ensamblaje: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Ensamblaje_mesa.SLDASM
+Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/plano_mesa.SLDDRW
+Imágenes: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Foto_plano_mesa.png)
+
+#### Ejemplo de vista extorsionada, grúa mecatrónica:
+![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Vista%20explosionada%20de%20gr%C3%BAa_page-0001.jpg)
+
+
+
 
 
 
