@@ -181,6 +181,12 @@ Imágenes: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/F
 #### Ejemplo de vista extorsionada, grúa mecatrónica:
 ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/Vista%20explosionada%20de%20gr%C3%BAa_page-0001.jpg)
 
+#### Mesa de IKEA, ejercicio
+Piezas: https://github.com/cebaldan5/Mecatronica-2024-2025/tree/main/L9/IKEA
+Ensamblaje: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA/ensamble_mesa.SLDASM
+Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA/ensamble_mesa.SLDDRW
+Imagen: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA/Imagen_mesa_IKEA.png)
+
 
 
 
