@@ -187,6 +187,11 @@ Ensamblaje: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA
 Plano: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA/ensamble_mesa.SLDDRW
 Imagen: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA/Imagen_mesa_IKEA.png)
 
+### 14/10/2024
+
+Método de inspiración, y bio inspiración. En el caso de una garra, se puede tomar inspiración de animales con pinzas ej. escarabajos, langostas, cocodrilos, cangrejos, etc. Lo más sencillo, dos dedos, con un solo movimiento, mecánica pasiva.
+Foto, calcado, articulaciones, diseño sencillo de círculos y rectángulos, diseño en CAD, ensamblaje. 
+
 
 
 
