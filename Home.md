@@ -192,6 +192,16 @@ Imagen: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L9/IKEA
 Método de inspiración, y bio inspiración. En el caso de una garra, se puede tomar inspiración de animales con pinzas ej. escarabajos, langostas, cocodrilos, cangrejos, etc. Lo más sencillo, dos dedos, con un solo movimiento, mecánica pasiva.
 Foto, calcado, articulaciones, diseño sencillo de círculos y rectángulos, diseño en CAD, ensamblaje. 
 
+#### Garra simple pasiva
+Piezas: https://github.com/cebaldan5/Mecatronica-2024-2025/tree/main/L10
+
+### 16/10/2024
+
+Retos:
+
+Pinza simple a pinza activa con servo motor
+
+Pinza simple simétrica pasiva
 
 
 
