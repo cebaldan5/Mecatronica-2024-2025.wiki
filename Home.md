@@ -197,13 +197,21 @@ Piezas: https://github.com/cebaldan5/Mecatronica-2024-2025/tree/main/L10
 
 ### 16/10/2024
 
-Retos:
+Hoy vimos el proceso de desarrollo de una pinza simétrica pasiva, la cual utiliza engranes para su funcionamiento.
 
-Pinza simple a pinza activa con servo motor
+Pinza simple simétrica pasiva:
+Ensamble: https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L11/Ensamble-barra-sim%C3%A9trica.FCStd
 
-Pinza simple simétrica pasiva
+Imagen: ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L11/Foto%20de%20ensamble.png)
 
+Actualmente tengo problemas con poner limites de colisión en los ensambles, y para poder hacer dibujos en ensambles.
 
+### 21/10/2024
+
+Pinza de hardware. "Todo o nada"
+
+Para estas pinzas el dibujo debe de marcar un solo grado de libertad
+Utilizar pinzas con paralelogramos, permite que la pinza siempre se mantenga en vertical, 6 piezas contra 2 piezas
 
 
 
