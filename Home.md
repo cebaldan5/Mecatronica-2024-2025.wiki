@@ -219,6 +219,9 @@ Utilizar pinzas con paralelogramos, permite que la pinza siempre se mantenga en 
 
 V=I.R⇒R=VI=5/20mA=250Ω⇒R=220Ω
 
+El arduino al final, tiene resistencias de salida internas. Protoboard ⇒ Soldadura ⇒ PCB prototipo ⇒ PCB industrial
+
+
 
 
 
