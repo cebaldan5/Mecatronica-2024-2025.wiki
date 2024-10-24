@@ -213,6 +213,10 @@ Pinza de hardware. "Todo o nada"
 Para estas pinzas el dibujo debe de marcar un solo grado de libertad
 Utilizar pinzas con paralelogramos, permite que la pinza siempre se mantenga en vertical, 6 piezas contra 2 piezas
 
+Pinzas con paralelogramo: https://github.com/cebaldan5/Mecatronica-2024-2025/tree/main/L12 
+
+Imagen ![](https://github.com/cebaldan5/Mecatronica-2024-2025/blob/main/L12/Garra-paralelogramo-imagen.png)
+
 ### 23/10/2024 
 
 99% los problemas vienen desde la conexión y los cables. El mejor amigo de esto, dentro de los multímetros es la continuidad. Recordando proyectos pasados, esta herramienta nos ayudo a determinar si ciertas soldaduras se habían realizado de manera correcta. Cálculos sencillos: encender un LED. Ley de Ohm (v=ri). GND (-), Resistencia R (〰), Voltaje, de donde viene y como se conecta. Elección de tensión, valor de resistencia, que LED. Voltaje de trabajo de arduino es de 5V usualmente, se puede dar 3.3V.
