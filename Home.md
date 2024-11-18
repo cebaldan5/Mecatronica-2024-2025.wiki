@@ -225,10 +225,51 @@ V=I.R⇒R=VI=5/20mA=250Ω⇒R=220Ω
 
 El arduino al final, tiene resistencias de salida internas. Protoboard ⇒ Soldadura ⇒ PCB prototipo ⇒ PCB industrial
 
+### 18/11/2025
 
+Definiciones y Modelo, prototipos funcionales. Plataformas en transparencia, licencia creative common. 
+"Cacharritos" cuadrúpedo 6 grados de libertad, unitree. Humanoide, daruin OP, desarrollo por dynamixe, motores por red. Conexión por buses ttl, Full duplex. 18-23 motores en una red. Potencia consumida por servos. USB entrega X energía máxima. Comunicación con identificación de números, motor 5 posición 4. Creación de rutinas. 25 V, batería ordenador y motores. algoritmo de caminado no es trivial. Estimación de centro de masa, cadenas cinemáticas. 
 
+Todo lo que tienes que considerar
 
+Motores inteligentes: firewall
 
+Mecatrónica y robótica no son lo mismo. Mecatrónicos = todólogos.
+
+Descripción Udrone,
+problema: hambre en el mundo, problemas de cosecha, lugares con cosecha bajo el agua, algas, generar alimento. 
+Someterse a Ley del mar. Oferta de restaurante solo comida del mar. 
+Diseño patentado inicial 
+
+Robots iniciales: Girona 500 (muy viejo), OceanOne (falta hidraulica), ROV (te)
+
+2015 robusto, 1/2 implementación industrial, 500,000. 
+Integración de diferentes elementos, modulares. ES279818B2
+
+planteación desde 0. 
+Arquitectura de control, 
+
+Metodología en ingeniería y científica. Investigación a nivel doctorado, y para desarrollo ingenieril. 
+
+Modelado: cuerpo rigido, 
+modelado de un dron. 
+variaciones de angulos no son las mismas 
+programar calculo de autopiloto. 
+
+n1=[x,y,z]
+
+si el robot esta totalmente hacia abajo a arriba, cos(0) usar representación que no tenga singularidades.
+lo que se hace es usar quaterniones, en lugar de matrices. Suma de 4 ángulos para la representación de un ángulo. Magnitud y ángulo. combinación de posiciones y ángulos. no x,y, ang, ang. Los quaterniones no tienen singularidades. 
+
+Conocer la fuerza y la inercia. 
+ 
+Mx° + Hx2 = tau, no lineal, toda la teoría no funciona. Contemplar sentido de desplazamiento, oposición de fuerzas por arrastre. 
+
+Aerodinámicas diferentes en cada eje. Aproximación de figura. Masa añadida por estas sumergido en el agua, por mayor viscosidad. coeficiente de fricción.
+
+efectos gravitacionales y flotación se miden con el respecto, con el inercial, no es valido sobre le cuerpo del robot. vector 3x1, congruencia de sistemas. Thrsuter Allocation matrix. 
+
+b tao matriz de impulsores. sentido de giro de los motores. conservación de momento angular, esta induciendo un momentum al cuerpo rígido. La inducción del momento angular sea nula para poder controlar el Yaw. Vista frente Dron, (desequilibrio minimo, pero inefeiciente). re orientación, inclinación de thrusters, por el hecho de estar inclinado DJI matrix 100, propellers en 0 y 2,5°. Todo esto y no hemos diseñado el robot. 6 meses para saber variables "minimas". Requisitos de diseño detallados. 
 
 
 
