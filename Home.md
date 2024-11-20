@@ -271,6 +271,20 @@ efectos gravitacionales y flotación se miden con el respecto, con el inercial, 
 
 b tao matriz de impulsores. sentido de giro de los motores. conservación de momento angular, esta induciendo un momentum al cuerpo rígido. La inducción del momento angular sea nula para poder controlar el Yaw. Vista frente Dron, (desequilibrio minimo, pero inefeiciente). re orientación, inclinación de thrusters, por el hecho de estar inclinado DJI matrix 100, propellers en 0 y 2,5°. Todo esto y no hemos diseñado el robot. 6 meses para saber variables "minimas". Requisitos de diseño detallados. 
 
+### 20/11/2024
+
+Mecánica, electrónica, control y programación. El control esta implícito. 
+Utilizar software para industriales, el diseño mecánico detallado, hecho en autodesk inventor, fusion 360°. Licencias de emprendedores 3 años. 
+Contemplar elongaciones de mangueras hidráulicas. Optimizar hasta tener la menor cantidad de errores posibles. Análisis dinámico del robot (sym escape). 
+Trabajo en windows y en ubuntu. Pyvalet. Atlas se mueve predefinidos aprendidos a través de imitación y los que no, se realiza con refuerzos. Tratar la autonomía como un problema lejano. 
+
+Centro de flotación > centro de masa. Material con menor densidad, no hay actuador de vejiga natatoria. 
+
+Material: isotérmico, isobárico, propiedad en la cual el material modifica sus características bajo el agua: hidroscopia. (variación de masa y volumen) 
+ABS, no usar al fundir, pero es higroscópico. 
+
+Autopiloto, Sonar CHIRP, thrusters, inferir
+
 
 
 
