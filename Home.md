@@ -285,6 +285,30 @@ ABS, no usar al fundir, pero es higroscópico.
 
 Autopiloto, Sonar CHIRP, thrusters, inferir
 
+### 25/11/2024
+
+Diseño CAD permite ver configuraciones del robot. 
+Manipulación, sistema hidráulico
+
+Proceso:
+
+Problema: Transferencia de potencia, de estanco a acuático. Criterios de estanqueidad IP, PWM > circuito hidráulico > poder
+
+Testbench y validación, no funcionó tan bien en agua, quedaron burbujas en el sistema hidráulico. 
+
+Dimensiones del brazo, alimentación de la pieza. asumes peso del robot, flotabilidad, pares de fricción y puedes dimensionar la fuerza del sistema. Relación optima entre potencia y trabajo. Al estar bajo el agua no se puede hacer análisis estático
+
+Motores para diferentes movimientos, interés del torque, diseño electrónico inicial con Arduino. Fabricación y montaje 
+
+pruebas con perturbaciones y trayectorias de estado. 
+
+Controlador 1, retroalimentación de aceleración PD, responder con cambios suaves y con error mínimo, logra control preciso de cambios suaves en ángulos, pero acumulaba error. 
+
+Controlador 2, linealización, menos perturbación pero en trayectoria no responde muy bien.
+
+Controlador 3, de modo deslizante, garantiza error casi 0, pero no eran buenos para seguimiento de trayectoria.
+
+Controlador 4, control geométrico, se formula el control por la obtención de proyección de orientación del robot, 
 
 
 
