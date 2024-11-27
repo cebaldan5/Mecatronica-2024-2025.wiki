@@ -310,5 +310,16 @@ Controlador 3, de modo deslizante, garantiza error casi 0, pero no eran buenos p
 
 Controlador 4, control geométrico, se formula el control por la obtención de proyección de orientación del robot, 
 
+### 27/11/2024
+
+LabVIEW, referente de instrumentación, SpaceX, interfaz grafica de QT. OpenLAB alternativa libre
+
+OpenCV: visión artificial
+
+mat = constructor de la clase mat, programación orientada a objetos, todo aparece con +, significa que son elementos públicos. 
+
+donde va el software ¿? idealmente el servidor en donde va más información, usualmente en el robot
+
+Luz como onda, ahora no particula. onda electromagnetica sin medio. En teoría da igual el medio. El agua es traicionaera, no te deja ver, se pierden las ondas electromagneticas después de 1 metro. Ponerle un cable, señales físicas. 
 
 
